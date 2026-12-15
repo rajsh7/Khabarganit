@@ -1,0 +1,275 @@
+{
+  "trade": {
+    "id": "trade",
+    "category": "देश / जी20",
+    "headline": "भारत और अमेरिका ने अंतरिम व्यापार समझौते पर हस्ताक्षर किए",
+    "subhead": "फ्लोरिडा में जी20 सम्मेलन के दौरान नरेंद्र मोदी और डोनाल्ड ट्रम्प की मौजूदगी में दोनों देशों के व्यापार अधिकारियों ने दस्तावेज़ पर हस्ताक्षर किए।",
+    "paragraphs": [
+      "अमेरिकी व्यापार अधिकारी ने एपी को बताया कि यह अंतरिम समझौता है। ट्रम्प ने इस मौके पर भारत की ओर से अमेरिकी विमानों और दूसरे उत्पादों की खरीद का भी ज़िक्र किया।"
+    ],
+    "image": "/images/pm_modi_g20_miami.jpg",
+    "author": "AP",
+    "sourceUrl": "https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1",
+    "date": "15 दिसंबर 2026"
+  },
+  "questions": {
+    "id": "questions",
+    "category": "देश / राजनीति",
+    "headline": "राहुल गांधी ने अमेरिका से खरीद के वादे पर प्रधानमंत्री से पूछे पाँच सवाल",
+    "subhead": "राहुल गांधी ने मंगलवार को पूछा कि सरकार ने अमेरिका से 500 अरब डॉलर के सामान की खरीद का अनुमान किस आधार पर लगाया।",
+    "paragraphs": [
+      "सोशल मीडिया पर अपनी पोस्ट में उन्होंने पेट्रोल और डीज़ल की खरीद को लेकर भी सरकार से स्पष्टीकरण माँगा।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/15/cover_1797308222729.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/india-us-trade-deal-rahul-gandhi-pm-modi-criticism-statement-139991281.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "mine": {
+    "id": "mine",
+    "category": "देश / पश्चिम बंगाल",
+    "headline": "आसनसोल खदान हादसे के बाद मज़दूरों ने सुरक्षा पर उठाए सवाल",
+    "subhead": "चिनाकुरी कोयला खदान में 13 दिसंबर के विस्फोट के बाद फँसे मज़दूरों तक पहुँचने के लिए बचाव दल काम कर रहे हैं।",
+    "paragraphs": [
+      "मज़दूरों का आरोप है कि एक शिफ्ट में विस्फोटों की संख्या बढ़ाई गई थी और गैस रिसाव की शिकायत पर कार्रवाई नहीं हुई। हादसे की वजह की स्वतंत्र पुष्टि अभी बाकी है।"
+    ],
+    "image": "/images/asansol_coal_mine.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/asansol-chinakuri-coal-mine-blast-workers-missing-rescue-operation-139990316.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "winter": {
+    "id": "winter",
+    "category": "देश / मौसम",
+    "headline": "उत्तर भारत में घना कोहरा, मध्य प्रदेश के शहडोल में पारा 4.8 डिग्री",
+    "subhead": "मंगलवार सुबह लखनऊ और कानपुर समेत उत्तर प्रदेश के कई ज़िलों में कोहरे से दृश्यता घटी। अयोध्या में न्यूनतम तापमान छह डिग्री दर्ज हुआ।",
+    "paragraphs": [
+      "राजस्थान और बिहार में भी कोहरा छाया रहा। मध्य प्रदेश के शहडोल में सोमवार को न्यूनतम तापमान पाँच डिग्री से नीचे चला गया।"
+    ],
+    "image": "/images/delhi_aqi.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/himachal-rajasthan-cold-wave-record-winter-weather-update-139987383.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "court": {
+    "id": "court",
+    "category": "देश / न्यायपालिका",
+    "headline": "परिसीमन और महिला आरक्षण से जुड़े प्रावधानों को सुप्रीम कोर्ट में चुनौती",
+    "subhead": "अधिवक्ता प्रियंका द्विवेदी ने 107वें संविधान संशोधन और परिसीमन कानून के कुछ हिस्सों के खिलाफ याचिका दाखिल की है।",
+    "paragraphs": [
+      "याचिका में लोकसभा और विधानसभाओं की सीटों में 50 प्रतिशत बढ़ोतरी की अनिवार्यता पर सवाल उठाया गया है।"
+    ],
+    "image": "/images/new_parliament_delhi.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/supreme-court-challenge-womens-reservation-delimitation-law-delhi-139987936.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "summit": {
+    "id": "summit",
+    "category": "विदेश / जी20",
+    "headline": "जी20 के दूसरे दिन ऊर्जा उत्पादन और एआई पर चर्चा",
+    "subhead": "मियामी के पास चल रहे शिखर सम्मेलन के आखिरी दिन अमेरिका ने ऊर्जा उत्पादन बढ़ाने को सुबह की बैठक के एजेंडे में रखा है।",
+    "paragraphs": [
+      "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प का एक और लक्ष्य कृत्रिम बुद्धिमत्ता के आर्थिक फायदों पर सदस्य देशों का समर्थन जुटाना है।"
+    ],
+    "image": "/images/pm_modi_g20_miami.jpg",
+    "author": "AP",
+    "sourceUrl": "https://apnews.com/article/352bf4ae9f84a5f7ffdd1d71f727cd84",
+    "date": "15 दिसंबर 2026"
+  },
+  "israel": {
+    "id": "israel",
+    "category": "विदेश / इज़राइल",
+    "headline": "इज़राइल में सात अक्टूबर के हमले की स्वतंत्र जाँच को मंज़ूरी",
+    "subhead": "गादी आइजनकोट की सरकार ने 2023 में हुए हमास के हमले की जाँच के लिए स्वतंत्र आयोग बनाने का फैसला किया है।",
+    "paragraphs": [
+      "आयोग सेना, खुफिया एजेंसियों और सरकार की भूमिका की समीक्षा करेगा। जाँच का एक सवाल यह है कि हमले से पहले कहाँ चूक हुई।"
+    ],
+    "image": "/images/gadi_eisenkot_israel.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/israel-hamas-attack-probe-netanyahu-eizenkot-government-investigation-139984012.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "ship": {
+    "id": "ship",
+    "category": "विदेश / होर्मुज",
+    "headline": "होर्मुज के पास जहाज़ पर हमले के बाद दो भारतीय नाविक लापता",
+    "subhead": "सोमालिया से संयुक्त अरब अमीरात जा रहे एमिरेट-5 पर ग्यारह भारतीय सवार थे। रिपोर्ट के मुताबिक तीन लोग झुलस गए।",
+    "paragraphs": [
+      "दुबई में पंजीकृत जहाज़ मवेशी लेकर जा रहा था। हमले की ज़िम्मेदारी को लेकर अभी स्थिति स्पष्ट नहीं है।"
+    ],
+    "image": "/images/oil_tanker_hormuz.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/hormuz-ship-attack-indian-sailors-missing-dubai-vessel-139984577.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "auction": {
+    "id": "auction",
+    "category": "खेल / आईपीएल",
+    "headline": "गोवा में कल आईपीएल नीलामी, 66 जगहों के लिए 282 खिलाड़ी",
+    "subhead": "16 दिसंबर की मिनी नीलामी में दस टीमों के पास कुल 295.60 करोड़ रुपये खर्च करने की गुंजाइश है।",
+    "paragraphs": [
+      "हर खाली स्थान के लिए औसतन करीब 4.48 करोड़ रुपये उपलब्ध हैं। अलग-अलग टीमों का बजट और उनकी ज़रूरतें अलग हैं।"
+    ],
+    "image": "/images/sports-lead.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-mini-auction-goa-players-list-franchise-bidding-updates-139977740.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "raza": {
+    "id": "raza",
+    "category": "खेल / वनडे",
+    "headline": "भारत के खिलाफ वनडे सीरीज़ में सिकंदर रज़ा संभालेंगे ज़िम्बाब्वे की कमान",
+    "subhead": "जनवरी 2027 में भारत के खिलाफ तीन वनडे के लिए ज़िम्बाब्वे ने 15 खिलाड़ियों की टीम चुनी है।",
+    "paragraphs": [
+      "चयनकर्ताओं ने अनुभवी बल्लेबाज़ ब्रेंडन टेलर को भी जगह दी है। टेलर ज़िम्बाब्वे के लिए वनडे में सबसे अधिक रन बनाने वाले बल्लेबाज़ हैं।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/14/dbgifmagic_-_2026-12-14t213154_611_1797264207588.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/sports/cricket/news/zimbabwe-cricket-squad-india-series-sikandar-raza-brendan-taylor-139986603.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "fees": {
+    "id": "fees",
+    "category": "खेल / आईपीएल",
+    "headline": "गावस्कर का सुझाव, खिलाड़ियों की फीस उनकी उपलब्धता से जुड़े",
+    "subhead": "सुनील गावस्कर ने कहा है कि सीज़न के कुछ हिस्से के लिए ही उपलब्ध खिलाड़ियों को उसी अनुपात में भुगतान मिलना चाहिए।",
+    "paragraphs": [
+      "पूर्व भारतीय कप्तान ने नीलामी के बाद नाम वापस लेने के मामलों में सख्ती की माँग भी की। यह उनका सुझाव है, लीग का घोषित नियम नहीं।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/15/cover_1797300400475.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-sunil-gavaskar-player-fees-medical-panel-rules-statement-139990554.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "captain": {
+    "id": "captain",
+    "category": "खेल / दिल्ली कैपिटल्स",
+    "headline": "दिल्ली कैपिटल्स ने केएल राहुल को कप्तान बनाया",
+    "subhead": "आईपीएल 2027 में अक्षर पटेल की जगह केएल राहुल दिल्ली की कप्तानी करेंगे। टीम ने सोमवार को इसकी घोषणा की।",
+    "paragraphs": [
+      "दिल्ली ने राहुल को 2025 में 14 करोड़ रुपये में अपनी टीम में लिया था। वह इससे पहले पंजाब की कप्तानी भी कर चुके हैं।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/14/dbgifmagic_-_2026-12-09t223343_683_1796835910882_1797243634389.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/kl-rahul-appointed-delhi-capitals-captain-ipl-2027-139983726.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "market": {
+    "id": "market",
+    "category": "व्यापार / शेयर बाज़ार",
+    "headline": "शुरुआती कारोबार में सेंसेक्स 300 अंक से ज़्यादा गिरा",
+    "subhead": "मंगलवार सुबह सेंसेक्स करीब 84,300 पर और निफ्टी 25,850 के आसपास कारोबार कर रहे थे।",
+    "paragraphs": [
+      "धातु और रियल एस्टेट कंपनियों के शेयरों पर बिकवाली का अधिक दबाव रहा। ये सुबह के स्तर हैं, दिन के बंद भाव नहीं।"
+    ],
+    "image": "/images/sensex_nifty_bse.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/share-bazar-nifty-sensex-auto-banking-share-market-live-update-139991092.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "prices": {
+    "id": "prices",
+    "category": "व्यापार / महँगाई",
+    "headline": "नवंबर में खुदरा महँगाई बढ़कर 6.17 प्रतिशत हुई",
+    "subhead": "सांख्यिकी मंत्रालय के प्रारंभिक आँकड़ों के अनुसार नवंबर 2025 की तुलना में इस नवंबर में उपभोक्ता कीमतें 6.17 प्रतिशत बढ़ीं।",
+    "paragraphs": [
+      "अक्टूबर में सालाना महँगाई दर 6.09 प्रतिशत थी। दोनों महीनों की दरों में 0.08 प्रतिशत अंक का अंतर है।"
+    ],
+    "image": "/images/desh-coins.jpg",
+    "author": "सांख्यिकी मंत्रालय",
+    "sourceUrl": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1797245162241-Press%20Release%20of%20CPI%20for%20November%202026.pdf",
+    "date": "15 दिसंबर 2026"
+  },
+  "gold": {
+    "id": "gold",
+    "category": "व्यापार / सर्राफा",
+    "headline": "सोमवार को दस ग्राम सोने की कीमत 1,461 रुपये घटी",
+    "subhead": "इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन के मुताबिक 14 दिसंबर को 24 कैरेट सोने का भाव करीब 1.26 लाख रुपये प्रति दस ग्राम रहा।",
+    "paragraphs": [
+      "चाँदी में भी गिरावट आई। एक किलो चाँदी 4,685 रुपये घटकर करीब 1.48 लाख रुपये पर पहुँची।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/14/1__10_1797230586325.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/gold-silver-price-fall-india-market-update-ibja-rates-14-december-2026-139982241.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "exports": {
+    "id": "exports",
+    "category": "व्यापार / निर्यात",
+    "headline": "अमेरिकी बाज़ार में कपड़ा और चमड़ा निर्यातकों की नज़र नई दरों पर",
+    "subhead": "अंतरिम करार में भारतीय सामान पर अमेरिकी शुल्क को 25 से 17 प्रतिशत करने का प्रस्ताव चर्चा में है।",
+    "paragraphs": [
+      "कपड़े, जूते और खिलौने बनाने वाली कंपनियों के लिए उत्पादवार दर और उसके लागू होने की तारीख अहम होगी।"
+    ],
+    "image": "/images/india_canada_textile_market.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/international/news/india-usa-trade-deal-g20-summit-donald-trump-signing-update-139988364.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "growth": {
+    "id": "growth",
+    "category": "वैचारिकी",
+    "headline": "विकास का फायदा किसे मिला, यह कैसे मापें?",
+    "subhead": "जी20 में मोदी ने आम लोगों की ज़िंदगी में बदलाव को विकास की कसौटी बनाने की बात की। इसके लिए राष्ट्रीय आय के साथ घरों की आय देखना भी उपयोगी है।",
+    "paragraphs": [
+      "मिसाल के लिए, किसी ज़िले में उत्पादन बढ़ने के साथ स्थानीय रोज़गार और महँगाई के बाद बची मज़दूरी का हिसाब रखें। इससे पता चलता है कि बढ़े हुए उत्पादन में कामगारों का हिस्सा कितना है।"
+    ],
+    "image": "/images/pm_modi_g20_miami.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/international/news/modi-miami-visit-g20-summit-trump-trade-deal-talks-139978055.html",
+    "date": "14 दिसंबर 2026"
+  },
+  "budget": {
+    "id": "budget",
+    "category": "वैचारिकी / खेल",
+    "headline": "नीलामी के औसत से किसी खिलाड़ी की कीमत क्यों नहीं पता चलती",
+    "subhead": "295.60 करोड़ रुपये को 66 से बाँटने पर करीब 4.48 करोड़ आते हैं। लेकिन दसों टीमें एक ही खाते से खर्च नहीं करतीं।",
+    "paragraphs": [
+      "जिस टीम को केवल एक तेज़ गेंदबाज़ चाहिए, वह अपना बड़ा बजट उसी पर लगा सकती है। उतनी ही रकम में पाँच स्थान भरने वाली टीम को अलग रणनीति चुननी होगी।"
+    ],
+    "image": "/images/sports-lead.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-mini-auction-goa-players-list-franchise-bidding-updates-139977740.html",
+    "date": "15 दिसंबर 2026"
+  },
+  "basket": {
+    "id": "basket",
+    "category": "वैचारिकी / अर्थव्यवस्था",
+    "headline": "आपके घर की महँगाई राष्ट्रीय औसत से अलग क्यों हो सकती है",
+    "subhead": "उपभोक्ता मूल्य सूचकांक में अलग-अलग वस्तुओं और सेवाओं का तय भार होता है। घर का बजट इसी अनुपात में बँटा हो, यह ज़रूरी नहीं।",
+    "paragraphs": [
+      "किराए में बढ़ोतरी का सीधा असर किराएदार पर होगा। अपने घर में रहने वाले परिवार के खर्च में वही बदलाव नहीं दिखेगा।"
+    ],
+    "image": "/images/desh-coins.jpg",
+    "author": "सांख्यिकी मंत्रालय",
+    "sourceUrl": "https://www.mospi.gov.in/uploads/latestreleasesfiles/1797245162241-Press%20Release%20of%20CPI%20for%20November%202026.pdf",
+    "date": "15 दिसंबर 2026"
+  },
+  "health": {
+    "id": "health",
+    "category": "सेहत / खेल",
+    "headline": "खराब हवा और बढ़ती गर्मी के बीच क्रिकेट की समयसारिणी पर सवाल",
+    "subhead": "एपी की रिपोर्ट के मुताबिक खिलाड़ी प्रदूषण और चरम मौसम के असर को देखते हुए मैचों के आयोजन में बदलाव की माँग कर रहे हैं।",
+    "paragraphs": [
+      "पिछले दिसंबर में लखनऊ में भारत और दक्षिण अफ्रीका का टी20 घने कोहरे में रद्द हुआ था। उत्तर भारत में सर्दियों के दौरान मैचों की संख्या घटाने पर भी चर्चा हुई है।"
+    ],
+    "image": "/images/delhi-pollution.jpg",
+    "author": "AP",
+    "sourceUrl": "https://apnews.com/article/cd7ae74f97b4693df233d3eb18ff9127",
+    "date": "15 दिसंबर 2026"
+  },
+  "quake": {
+    "id": "quake",
+    "category": "विदेश / चीन",
+    "headline": "गांसू में भूकंप के बाद क्षतिग्रस्त इमारतों में लोगों की तलाश",
+    "subhead": "चीन के गांसू प्रांत में सोमवार सुबह आए भूकंप से कई इमारतें गिर गईं। बचाव दल मलबे में फँसे लोगों की तलाश में जुटे।",
+    "paragraphs": [
+      "स्थानीय रिपोर्ट के अनुसार भूकंप का केंद्र बाइयिन शहर की हुईनिंग काउंटी में करीब दस किलोमीटर की गहराई पर था।"
+    ],
+    "image": "/images/seismograph_quake.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/international/news/china-gansu-earthquake-rescue-operation-updates-139980528.html",
+    "date": "14 दिसंबर 2026"
+  }
+}

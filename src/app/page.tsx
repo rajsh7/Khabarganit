@@ -8,17 +8,17 @@ import news from "@/data/hindiEdition.json";
 
 type StoryItem = (typeof news)[keyof typeof news];
 
-const HERO_STORY = news.trade;
-const TOP_STORIES = [news.market, news.questions, news.auction, news.winter, news.exports, news.mine];
+const HERO_STORY = news.mine;
+const TOP_STORIES = [news.odi, news.market, news.veto, news.winter, news.auction, news.health];
 
 const sections = [
-  { key: "desh", title: "देश", stories: [news.court, news.questions, news.mine, news.winter] },
-  { key: "videsh", title: "विदेश", stories: [news.summit, news.ship, news.israel, news.quake] },
-  { key: "khel", title: "खेल", stories: [news.auction, news.fees, news.raza, news.captain] },
-  { key: "vyapar", title: "व्यापार", stories: [news.exports, news.prices, news.market, news.gold] },
-  { key: "vaichariki", title: "वैचारिकी", stories: [news.growth, news.budget, news.basket, news.health] },
+  { key: "desh", title: "देश", stories: [news.drones, news.winter, news.gate, news.cab] },
+  { key: "videsh", title: "विदेश", stories: [news.veto, news.power, news.bangladesh, news.trade] },
+  { key: "khel", title: "खेल", stories: [news.odi, news.auction, news.ireland, news.century] },
+  { key: "vyapar", title: "व्यापार", stories: [news.europe, news.market, news.ipo, news.gold] },
+  { key: "vaichariki", title: "वैचारिकी", stories: [news.tariffs, news.budget, news.listing, news.health] },
   { key: "sehat", title: "सेहत", stories: [news.health] },
-  { key: "explainer", title: "एक्सप्लेनर", stories: [news.basket, news.growth, news.budget] },
+  { key: "explainer", title: "एक्सप्लेनर", stories: [news.listing, news.tariffs, news.budget] },
 ];
 
 function StoryPhoto({ story, sizes, hero = false, full = false }: {

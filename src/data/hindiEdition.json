@@ -2,275 +2,275 @@
   "mine": {
     "id": "mine",
     "category": "देश / पश्चिम बंगाल",
-    "headline": "आसनसोल खदान हादसे में 15 और शव मिले, मृतकों की संख्या 33 पहुँची",
-    "subhead": "पश्चिम बंगाल की चिनाकुरी कोयला खदान में गुरुवार को पाँचवें दिन भी बचाव अभियान जारी रहा। दैनिक भास्कर की सुबह की रिपोर्ट के मुताबिक बचाव दलों ने 15 और शव निकाले।",
+    "headline": "आसनसोल खदान हादसे में मृतकों की संख्या 36 हुई, पंखा खराब होने से बचाव कार्य रुका",
+    "subhead": "चिनाकुरी की तीन नंबर खदान में शुक्रवार सुबह हवा पहुँचाने वाला पंखा खराब हो गया। दैनिक भास्कर के मुताबिक बचाव दल को कुछ समय के लिए बाहर बुलाना पड़ा।",
     "paragraphs": [
-      "रविवार को तीन नंबर खदान में विस्फोट हुआ था। सेना समेत करीब 40 टीमें भूमिगत सुरंगों में मज़दूरों की तलाश कर रही हैं।",
-      "खदान में अब भी कितने लोग फँसे हैं, इस पर अलग-अलग एजेंसियों के आँकड़े मेल नहीं खाते।"
+      "पश्चिम बंगाल के आसनसोल में 13 दिसंबर को इस खदान में विस्फोट हुआ था। शुक्रवार सुबह तक 36 शव निकाले जा चुके थे। रिपोर्ट के मुताबिक 20 से अधिक लोग अब भी अंदर फँसे थे।",
+      "खदान में पानी का स्तर भी बढ़ रहा है। सुबह करीब चार बजे पंखे में खराबी आने के बाद उसकी मरम्मत का काम शुरू हुआ।"
     ],
     "image": "/images/asansol_coal_mine.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/west-bengal-asansol-chinakuri-coal-mine-accident-rescue-operation-140010819.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/west-bengal-chinakuri-coal-mine-blast-arrests-ecl-accident-update-140021126.html",
+    "date": "18 दिसंबर 2026"
+  },
+  "review": {
+    "id": "review",
+    "category": "देश / नई दिल्ली",
+    "headline": "दिल्ली लौटते ही प्रधानमंत्री ने आसनसोल में बचाव अभियान की जानकारी ली",
+    "subhead": "चार देशों की यात्रा के बाद शुक्रवार सुबह दिल्ली पहुँचे नरेंद्र मोदी ने हवाई अड्डे पर गृह मंत्री अमित शाह और प्रधानमंत्री कार्यालय के अधिकारियों के साथ बैठक की।",
+    "paragraphs": [
+      "पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी वीडियो के ज़रिए बैठक में शामिल हुए। खदान हादसे के कारण पालम में प्रस्तावित स्वागत कार्यक्रम रद्द कर दिया गया था।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/comp_1_-_2026-12-18t082741_761_1797562775238.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/pm-modi-returns-india-asansol-mine-accident-welcome-cancelled-140021270.html",
+    "date": "18 दिसंबर 2026"
   },
   "winter": {
     "id": "winter",
     "category": "देश / मौसम",
-    "headline": "उत्तर प्रदेश में कोहरे से 40 से ज़्यादा ट्रेनें लेट, श्रीनगर में 16 उड़ानें रद्द",
-    "subhead": "बुधवार को लखनऊ समेत उत्तर प्रदेश के आठ हवाई अड्डों पर दृश्यता शून्य तक गिर गई। दस से ज़्यादा उड़ानों के समय पर भी असर पड़ा।",
+    "headline": "उत्तर प्रदेश के 45 शहरों में घना कोहरा, 50 से ज़्यादा ट्रेनें देरी से चलीं",
+    "subhead": "शुक्रवार सुबह लखनऊ, कानपुर और प्रयागराज समेत उत्तर प्रदेश के कई शहरों में कोहरे के साथ ठंडी हवाएँ चलीं।",
     "paragraphs": [
-      "श्रीनगर में बर्फबारी के बाद शाम पाँच बजे से रनवे पर उड़ानें रोकनी पड़ीं। उत्तराखंड की नीती घाटी में तापमान शून्य से 17 डिग्री नीचे दर्ज किया गया।"
+      "वाराणसी और कानपुर समेत कई स्टेशनों पर यात्रियों को ट्रेनों के लिए लंबा इंतज़ार करना पड़ा। राजस्थान के फतेहपुर में रात का तापमान पाँच डिग्री सेल्सियस से नीचे रहा।"
     ],
     "image": "/images/delhi_aqi.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/uttarakhand-niti-valley-temperature-himachal-cold-day-alert-weather-140007856.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/uttarakhand-himachal-kashmir-snowfall-mp-cold-wave-alert-up-weather-140018127.html",
+    "date": "18 दिसंबर 2026"
   },
-  "drones": {
-    "id": "drones",
-    "category": "देश / रक्षा",
-    "headline": "सेना ने ड्रोन की खरीद के लिए पुर्ज़ों के मूल देश का प्रमाण माँगा",
-    "subhead": "सेना की एक निविदा में आपूर्तिकर्ताओं से प्रमाण माँगा गया है कि ड्रोन में लगे कलपुर्ज़े चीन में नहीं बने हैं।",
+  "parliament": {
+    "id": "parliament",
+    "category": "देश / संसद",
+    "headline": "शीतकालीन सत्र से पहले सांसदों के लिए नए निर्देश, संसद परिसर में धरने पर रोक",
+    "subhead": "लोकसभा सचिवालय ने सांसदों से कहा है कि वे संसद भवन परिसर में धरना, भूख हड़ताल या धार्मिक आयोजन नहीं कर सकेंगे।",
     "paragraphs": [
-      "रिपोर्ट के मुताबिक अलग से जारी 125 ड्रोन की एक निविदा में कंपनियों को हार्डवेयर और सॉफ्टवेयर की सुरक्षा से जुड़ा प्रमाणपत्र भी देना होगा।"
+      "निर्देशों में पोस्टर, तख्तियाँ और बैनर परिसर के अंदर लाने और प्रदर्शित करने पर भी रोक लगाई गई है।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548__34_1797464517580.jpg",
+    "image": "/images/new_parliament_delhi.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/indian-army-bans-chinese-parts-weapons-make-in-india-policy-140010852.html",
+    "sourceUrl": "https://www.bhaskar.com/national/news/parliament-winter-session-new-bills-list-rs-bulletin-updates-140017434.html",
     "date": "17 दिसंबर 2026"
   },
-  "gate": {
-    "id": "gate",
+  "festival": {
+    "id": "festival",
     "category": "देश / शिक्षा",
-    "headline": "गेट 2027 का विषयवार कार्यक्रम जारी, छह फरवरी से शुरू होंगी परीक्षाएँ",
-    "subhead": "आईआईटी मद्रास के कार्यक्रम के अनुसार गेट की परीक्षाएँ फरवरी में तीन सप्ताहांत पर होंगी। इसके लिए 6, 7, 13, 14, 20 और 21 फरवरी की तारीखें तय हैं।",
+    "headline": "आईआईटी बॉम्बे में 21 दिसंबर से मूड इंडिगो, इस बार भारतीय गलियों पर केंद्रित उत्सव",
+    "subhead": "मुंबई में आईआईटी बॉम्बे का वार्षिक सांस्कृतिक उत्सव 24 दिसंबर तक चलेगा। यह मूड इंडिगो का 56वाँ संस्करण है।",
     "paragraphs": [
-      "पहली पाली सुबह साढ़े नौ से दोपहर साढ़े बारह बजे तक और दूसरी दोपहर ढाई से शाम साढ़े पाँच बजे तक चलेगी। नतीजे 19 मार्च को आने हैं।"
+      "आयोजकों ने इस बार का विषय ‘द गली मेडली’ रखा है। चार दिन के कार्यक्रमों में गीतकार जावेद अख्तर छात्रों से बातचीत करेंगे।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/16/en_iit_madras-0_1797410134853.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/099-730x548_1797510723694.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/career/news/gate-2027-exam-schedule-iit-madras-dates-result-date-140005219.html",
-    "date": "16 दिसंबर 2026"
-  },
-  "cab": {
-    "id": "cab",
-    "category": "देश / बेंगलुरु",
-    "headline": "बेंगलुरु एयरपोर्ट के पास इलेक्ट्रिक कैब में तोड़फोड़, पुलिस ने मामला दर्ज किया",
-    "subhead": "केम्पेगौड़ा हवाई अड्डे के पास बुधवार को एक कैब चालक ने मारपीट और गाड़ी में तोड़फोड़ की शिकायत दर्ज कराई।",
-    "paragraphs": [
-      "पुलिस के मुताबिक कुछ लोगों ने गलम्मा सर्कल के पास गाड़ी रुकवाई और सामने का शीशा तोड़ दिया। अज्ञात लोगों के खिलाफ प्राथमिकी दर्ज हुई है।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/dbgifmagic_-_2026-12-17t000511_119_1797446207395.gif",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/bengaluru-airport-cab-vandalism-attack-case-fir-update-140008284.html",
+    "sourceUrl": "https://www.bhaskar.com/g/career/news/mood-indigo-iit-bombay-cultural-fest-gali-medley-mumbai-updates-140015947.html",
     "date": "17 दिसंबर 2026"
   },
   "veto": {
     "id": "veto",
     "category": "विदेश / अमेरिका",
-    "headline": "ट्रम्प ने एपस्टीन मामले की और फाइलें जारी करने वाले विधेयक पर वीटो लगाया",
-    "subhead": "अमेरिकी राष्ट्रपति डोनाल्ड ट्रम्प ने बुधवार को उस विधेयक को रोक दिया जिसमें प्रशासन से जेफ्री एपस्टीन की जाँच से जुड़े और दस्तावेज़ सार्वजनिक करने को कहा गया था।",
+    "headline": "अमेरिकी कांग्रेस ने ट्रम्प का वीटो पलटा, एपस्टीन के और दस्तावेज़ जारी करने का विधेयक कानून बना",
+    "subhead": "अमेरिकी प्रतिनिधि सभा और सीनेट ने गुरुवार को राष्ट्रपति डोनाल्ड ट्रम्प की आपत्ति खारिज कर दी। अब प्रशासन को जेफ्री एपस्टीन की जाँच से जुड़े और रिकॉर्ड सार्वजनिक करने होंगे।",
     "paragraphs": [
-      "विधेयक को दोनों प्रमुख दलों के सांसदों का समर्थन मिला था। राष्ट्रपति के वीटो को पलटने के लिए प्रतिनिधि सभा और सीनेट, दोनों में दो-तिहाई बहुमत चाहिए।"
+      "ट्रम्प ने एक दिन पहले ही विधेयक पर वीटो लगाया था। दोनों सदनों में रिपब्लिकन और डेमोक्रेट सांसदों ने इसे पलटने के लिए ज़रूरी बहुमत जुटाया।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/db_cover_size_-_2026-12-17t102516_805_1797483414624.png",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/international/news/usa-trump-veto-epstein-files-congress-vote-update-140011996.html",
-    "date": "17 दिसंबर 2026"
+    "image": "/images/us-midterms.jpg",
+    "author": "एसोसिएटेड प्रेस",
+    "sourceUrl": "https://apnews.com/article/de06349c70ec020b657821abf48e9105",
+    "date": "18 दिसंबर 2026"
   },
-  "power": {
-    "id": "power",
-    "category": "विदेश / पश्चिम एशिया",
-    "headline": "सऊदी अरब के जाज़ान में बिजलीघर पर हमले के बाद कई इलाकों में बत्ती गुल",
-    "subhead": "दैनिक भास्कर के मुताबिक यमन के हूती विद्रोहियों ने दक्षिणी सऊदी अरब के एक बिजलीघर को निशाना बनाया।",
+  "britain": {
+    "id": "britain",
+    "category": "विदेश / ब्रिटेन",
+    "headline": "ब्रिटेन में हाउस ऑफ लॉर्ड्स की जगह निर्वाचित सीनेट बनाने का प्रस्ताव",
+    "subhead": "प्रधानमंत्री एंडी बर्नहैम ने गुरुवार को हाउस ऑफ कॉमन्स में कहा कि सरकार संसद के ऊपरी सदन की व्यवस्था बदलने के लिए विधेयक लाएगी।",
     "paragraphs": [
-      "हमले के बाद आसपास के कई इलाकों में बिजली आपूर्ति बाधित हुई। शुरुआती रिपोर्ट में किसी के हताहत होने की सूचना नहीं थी।"
+      "प्रस्ताव के मुताबिक नई सीनेट की संरचना अगले आम चुनाव में मिले मतों से तय होगी। बदलाव के लिए अभी संसद से कानून पारित होना बाकी है।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548_-_2026-12-17t074101_489_1797473558361.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_31_a_1797512857202.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/international/news/saudi-arabia-houthi-rebel-attack-jazan-power-plant-us-alert-140011087.html",
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/uk-pm-andy-burnham-abolish-house-lords-elected-senate-reform-140016319.html",
     "date": "17 दिसंबर 2026"
   },
   "bangladesh": {
     "id": "bangladesh",
-    "category": "विदेश / बांग्लादेश",
-    "headline": "विजय दिवस पर शेख हसीना ने 1971 में भारत की भूमिका को याद किया",
-    "subhead": "बांग्लादेश की पूर्व प्रधानमंत्री शेख हसीना ने 16 दिसंबर को जारी पत्र में मुक्ति संग्राम के दौरान भारत से मिली मदद के लिए आभार जताया।",
+    "category": "विदेश / दक्षिण एशिया",
+    "headline": "बांग्लादेश के प्रधानमंत्री की भारत यात्रा पर बातचीत, तारीख अभी तय नहीं",
+    "subhead": "बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने बताया कि प्रधानमंत्री तारिक रहमान अगले साल भारत आ सकते हैं।",
     "paragraphs": [
-      "उन्होंने पाकिस्तान के खिलाफ युद्ध में जान गँवाने वाले भारतीय सैनिकों का भी ज़िक्र किया। इस साल बांग्लादेश की जीत के 55 वर्ष पूरे हुए।"
+      "गुरुवार को कबीर ने कहा कि दोनों सरकारें यात्रा के बारे में चर्चा कर रही हैं। उन्होंने किसी निश्चित तारीख की पुष्टि नहीं की।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/16/comp_9__1_1797439218922.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_30_1797512681218.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/international/news/bangladesh-victory-day-sheikh-hasina-india-tribute-1971-war-140007057.html",
-    "date": "16 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/international/news/india-bangladesh-ganges-water-sharing-tarique-rahman-visit-talks-140016206.html",
+    "date": "17 दिसंबर 2026"
   },
-  "trade": {
-    "id": "trade",
-    "category": "विदेश / भारत-अमेरिका",
-    "headline": "अमेरिका से 500 अरब डॉलर की खरीद पर पीयूष गोयल ने कहा, यह इरादा है",
-    "subhead": "डोनाल्ड ट्रम्प ने जी20 बैठक के बाद कहा था कि भारत पाँच साल में अमेरिका से कम से कम 500 अरब डॉलर की खरीद करेगा।",
+  "ukraine": {
+    "id": "ukraine",
+    "category": "विदेश / कूटनीति",
+    "headline": "ब्रसेल्स में मोदी और ज़ेलेंस्की की मुलाकात, शांति प्रस्ताव पर चर्चा",
+    "subhead": "बेल्जियम की राजधानी में गुरुवार को प्रधानमंत्री नरेंद्र मोदी और यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की के बीच करीब आधे घंटे बातचीत हुई।",
     "paragraphs": [
-      "वाणिज्य मंत्री पीयूष गोयल के मुताबिक यह संभावित खरीद का अनुमान है। भारत ने इस रकम के ऑर्डर देने की बाध्यकारी गारंटी नहीं दी है।"
+      "दैनिक भास्कर के मुताबिक बैठक में रूस और यूक्रेन के बीच युद्ध रोकने के लिए भारत की ओर से रखे गए प्रस्ताव पर चर्चा हुई।"
     ],
-    "image": "/images/pm_modi_g20_miami.jpg",
+    "image": "/images/modi-zelenskyy.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/international/news/g20-miami-summit-pm-modi-donald-trump-artificial-intelligence-ai-139997747.html",
-    "date": "16 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/international/news/pm-modi-meets-volodymyr-zelenskyy-brussels-ukraine-russia-war-talks-140014819.html",
+    "date": "17 दिसंबर 2026"
   },
-  "odi": {
-    "id": "odi",
-    "category": "खेल / भारत-श्रीलंका",
-    "headline": "रोहित शर्मा के 179 रन, भारत ने श्रीलंका को 96 रन से हराकर सीरीज़ बराबर की",
-    "subhead": "बेंगलुरु में दूसरे वनडे की जीत के साथ भारत और श्रीलंका तीन मैचों की सीरीज़ में 1-1 की बराबरी पर आ गए हैं।",
+  "rcb": {
+    "id": "rcb",
+    "category": "खेल / आईपीएल",
+    "headline": "आर्यमन विक्रम बिड़ला बने आरसीबी के चेयरमैन, सत्यन गजवानी उपाध्यक्ष",
+    "subhead": "रॉयल चैलेंजर्स बेंगलुरु का अधिग्रहण पूरा होने के बाद फ्रेंचाइज़ी ने नए नेतृत्व की घोषणा की है। बिड़ला घरेलू क्रिकेट में मध्य प्रदेश के लिए खेल चुके हैं।",
     "paragraphs": [
-      "रोहित ने श्रीलंका के खिलाफ वनडे में सबसे ज़्यादा छक्के लगाने के मामले में शाहिद अफरीदी को पीछे छोड़ा। श्रीलंका के खिलाफ इस प्रारूप में भारत की यह 100वीं जीत थी।"
+      "आदित्य बिड़ला समूह, टाइम्स ऑफ इंडिया समूह, बोल्ट वेंचर्स और ब्लैकस्टोन ने मिलकर फ्रेंचाइज़ी खरीदी है। नए प्रबंधन ने बेंगलुरु से टीम का जुड़ाव बनाए रखने की बात कही।"
     ],
-    "image": "/images/sports-lead.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797556944108.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/india-vs-srilanka-bengaluru-odi-rohit-sharma-record-afridi-win-140008075.html",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/rcb-acquisition-bengaluru-aryaman-birla-satyan-gajwani-news-140021308.html",
+    "date": "18 दिसंबर 2026"
+  },
+  "adelaide": {
+    "id": "adelaide",
+    "category": "खेल / टेस्ट क्रिकेट",
+    "headline": "एडिलेड टेस्ट में दूसरे दिन लंच तक न्यूज़ीलैंड के सात विकेट पर 310 रन",
+    "subhead": "ऑस्ट्रेलिया के खिलाफ न्यूज़ीलैंड ने सुबह चार विकेट पर 240 रन से पहली पारी आगे बढ़ाई। लंच तक टीम ने 70 रन जोड़े और तीन विकेट गँवाए।",
+    "paragraphs": [
+      "मिचेल स्टार्क ने पारी में अपने विकेटों की संख्या तीन तक पहुँचाई। उनकी गेंद पर स्टीव स्मिथ ने दूसरी स्लिप में एक हाथ से डेरिल मिचेल का कैच लिया।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797563140965.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/adelaide-test-steve-smith-catch-mitchell-starc-australia-new-zealand-140021654.html",
+    "date": "18 दिसंबर 2026"
+  },
+  "squash": {
+    "id": "squash",
+    "category": "खेल / स्क्वैश",
+    "headline": "भारत ने विश्व पुरुष टीम स्क्वैश चैंपियनशिप में पहली बार पदक पक्का किया",
+    "subhead": "दक्षिण कोरिया में भारत ने स्विट्ज़रलैंड को 2-0 से हराकर सेमीफाइनल में प्रवेश किया। शुक्रवार को अंतिम चार में भारत का मुकाबला फ्रांस से तय है।",
+    "paragraphs": [
+      "रमित और अभय ने अपने मुकाबले जीते। दो जीत के साथ ही क्वार्टर फाइनल का फैसला हो गया और तीसरा मैच खेलने की ज़रूरत नहीं पड़ी।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/dbgifmagic__76_1797525725163.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/sports/news/india-squash-team-world-championship-semifinal-cheongju-win-140017377.html",
     "date": "17 दिसंबर 2026"
   },
   "auction": {
     "id": "auction",
     "category": "खेल / आईपीएल",
-    "headline": "पथिराना के लिए मुंबई ने लगाए 28 करोड़, सिद्धार्थ जून को लखनऊ ने खरीदा",
-    "subhead": "आईपीएल 2027 की मिनी नीलामी में श्रीलंका के तेज़ गेंदबाज़ मथीशा पथिराना पर सबसे बड़ी बोली लगी। मुंबई इंडियंस ने उन्हें 28 करोड़ रुपये में अपनी टीम में लिया।",
+    "headline": "आईपीएल नीलामी में लगभग 60 प्रतिशत रकम तेज़ गेंदबाज़ों और सीम बॉलिंग ऑलराउंडरों पर लगी",
+    "subhead": "आईपीएल 2027 की मिनी नीलामी में दस टीमों ने 68 खिलाड़ियों को चुना। इन खिलाड़ियों पर कुल 223.25 करोड़ रुपये खर्च हुए।",
     "paragraphs": [
-      "लखनऊ सुपर जायंट्स ने दिल्ली के 20 वर्षीय विकेटकीपर-बल्लेबाज़ सिद्धार्थ जून पर 19.75 करोड़ रुपये खर्च किए। उनका शुरुआती मूल्य 30 लाख रुपये था।"
+      "तेज़ गेंदबाज़ों और तेज़ गेंदबाज़ी करने वाले ऑलराउंडरों की हिस्सेदारी 59.82 प्रतिशत रही। 2024 की नीलामी में इन्हीं खिलाड़ियों पर कुल खर्च का 67.04 प्रतिशत लगा था।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_14_ipl_cover_1797451275030.gif",
+    "image": "/images/sports-lead.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-surprise-pathirana-record-deal-siddharth-june-140007770.html",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-uncapped-players-fast-bowlers-spend-analysis-140016404.html",
     "date": "17 दिसंबर 2026"
-  },
-  "ireland": {
-    "id": "ireland",
-    "category": "खेल / महिला क्रिकेट",
-    "headline": "भारतीय महिला टीम जुलाई में आयरलैंड में छह मैच खेलेगी",
-    "subhead": "क्रिकेट आयरलैंड ने गुरुवार को भारत के जुलाई 2027 के दौरे की पुष्टि की। भारतीय महिला टीम 2006 के बाद पहली बार वहाँ द्विपक्षीय सीरीज़ खेलेगी।",
-    "paragraphs": [
-      "तीन वनडे 19, 21 और 24 जुलाई को खेले जाएँगे। इनके बाद दोनों टीमें तीन टी20 मैचों में आमने-सामने होंगी।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/cover_1797486190467.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/indian-womens-cricket-team-ireland-tour-schedule-odi-t20-series-140012236.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "century": {
-    "id": "century",
-    "category": "खेल / वनडे",
-    "headline": "हरमनप्रीत के 110 रन की बदौलत भारत ने दक्षिण अफ्रीका को 80 रन से हराया",
-    "subhead": "पार्ल में पहले महिला वनडे में भारत ने 286 रन बनाए। दक्षिण अफ्रीका की पारी 44.5 ओवर में 206 रन पर समाप्त हुई।",
-    "paragraphs": [
-      "हरमनप्रीत कौर ने 103 गेंदों में नौ चौके और दो छक्के लगाए। अपने नौवें वनडे शतक के लिए उन्हें प्लेयर ऑफ द मैच चुना गया।"
-    ],
-    "image": "/images/harmanpreet_kaur_century.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/sports/cricket/news/india-women-cricket-south-africa-harmanpreet-kaur-century-paarl-odi-140006890.html",
-    "date": "16 दिसंबर 2026"
   },
   "market": {
     "id": "market",
     "category": "व्यापार / शेयर बाज़ार",
-    "headline": "गुरुवार सुबह सेंसेक्स 200 अंक से ज़्यादा गिरा, निफ्टी 25,550 के करीब",
-    "subhead": "17 दिसंबर के शुरुआती कारोबार में सेंसेक्स करीब 83,300 पर था। निफ्टी में भी लगभग 100 अंक की गिरावट दर्ज हुई।",
+    "headline": "शुक्रवार सुबह सेंसेक्स करीब 300 अंक गिरा, निफ्टी 25,600 से नीचे",
+    "subhead": "18 दिसंबर के शुरुआती कारोबार में सेंसेक्स 83,300 के नीचे आ गया। निफ्टी में भी करीब 60 अंक की गिरावट दिखी।",
     "paragraphs": [
-      "रोज़मर्रा के उपभोक्ता सामान, रियल एस्टेट और आईटी कंपनियों के शेयरों पर बिकवाली का सबसे ज़्यादा दबाव रहा।"
+      "रोज़मर्रा की उपभोक्ता वस्तुएँ बनाने वाली कंपनियों और वाहन कंपनियों के शेयरों पर बिकवाली का ज़्यादा दबाव रहा।"
     ],
     "image": "/images/sensex_nifty_bse.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/business/news/sensex-nifty-market-crash-realty-it-shares-selloff-live-update-140011660.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/business/news/nifty-sensex-market-crash-fmcg-auto-share-selloff-live-update-140021897.html",
+    "date": "18 दिसंबर 2026"
   },
-  "ipo": {
-    "id": "ipo",
-    "category": "व्यापार / आईपीओ",
-    "headline": "लालबाबा इंजीनियरिंग का शेयर एनएसई पर 530.05 रुपये में खुला",
-    "subhead": "कंपनी ने आईपीओ में एक शेयर का मूल्य 422 रुपये तय किया था। गुरुवार को एनएसई पर पहली कीमत इससे 25.60 प्रतिशत ऊपर रही।",
+  "apple": {
+    "id": "apple",
+    "category": "व्यापार / तकनीक",
+    "headline": "भारत में एपल ने सेल्फ सर्विस रिपेयर की शुरुआत की",
+    "subhead": "एपल ने 17 दिसंबर को भारत में दो सेवाएँ शुरू कीं। इनके ज़रिए ग्राहक और स्वतंत्र मरम्मत केंद्र कंपनी के असली पुर्ज़े, औज़ार और मरम्मत के निर्देश हासिल कर सकेंगे।",
     "paragraphs": [
-      "बीएसई पर पहला भाव 530.50 रुपये रहा। कंपनी के 967 करोड़ रुपये के आईपीओ में उपलब्ध शेयरों के मुकाबले 62.71 गुना बोलियाँ मिली थीं।"
+      "सेल्फ सर्विस रिपेयर उन ग्राहकों के लिए है जिन्हें इलेक्ट्रॉनिक उपकरणों की मरम्मत का अनुभव है। स्वतंत्र दुकानों के लिए कंपनी ने अलग से पुर्ज़ों की आपूर्ति का कार्यक्रम शुरू किया है।"
     ],
-    "image": "/images/business-lead.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/business/news/lalbaba-engineering-share-listing-nse-bse-ipo-price-gain-update-140011897.html",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548__3_1797530009789.jpg",
+    "author": "एपल",
+    "sourceUrl": "https://www.apple.com/in/newsroom/2026/12/apple-launches-new-repair-options-in-india/",
     "date": "17 दिसंबर 2026"
-  },
-  "europe": {
-    "id": "europe",
-    "category": "व्यापार / यूरोपीय संघ",
-    "headline": "ब्रसेल्स में भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
-    "subhead": "प्रधानमंत्री नरेंद्र मोदी की बेल्जियम यात्रा के दौरान भारत और यूरोपीय संघ ने व्यापार समझौते पर दस्तखत किए। इसके तहत कई उत्पादों पर आयात शुल्क घटाने की योजना है।",
-    "paragraphs": [
-      "भारतीय निर्यातकों और यूरोप से सामान मँगाने वाली कंपनियों के लिए दो बातें अहम होंगी। पहली, उनके उत्पाद पर कितनी कटौती होगी और दूसरी, नई दर किस तारीख से लागू होगी।"
-    ],
-    "image": "/images/india_canada_textile_market.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/international/news/india-canada-usa-eu-trade-deal-pm-modi-brussels-visit-update-140001068.html",
-    "date": "16 दिसंबर 2026"
   },
   "gold": {
     "id": "gold",
     "category": "व्यापार / सर्राफा",
-    "headline": "बुधवार को चाँदी 2,344 रुपये प्रति किलो सस्ती हुई, सोने में भी गिरावट",
-    "subhead": "इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन के अनुसार 16 दिसंबर को एक किलो चाँदी का भाव करीब 1.46 लाख रुपये रहा।",
+    "headline": "गुरुवार को चाँदी 3,370 रुपये प्रति किलो चढ़ी, सोना भी महँगा हुआ",
+    "subhead": "इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन के मुताबिक 17 दिसंबर को एक किलो चाँदी का भाव करीब 1.49 लाख रुपये पर पहुँचा।",
     "paragraphs": [
-      "दस ग्राम 24 कैरेट सोने की कीमत 759 रुपये घटकर करीब 1.25 लाख रुपये रह गई। दोनों धातुओं में लगातार चौथे कारोबारी दिन गिरावट दर्ज हुई।"
+      "दस ग्राम 24 कैरेट सोने की कीमत 652 रुपये बढ़ी। इस बढ़त के बाद इसका भाव करीब 1.26 लाख रुपये रहा।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/16/eod-6_1797403556358.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/eod-8__2_1797489902006.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/business/news/gold-silver-price-fall-india-bullion-market-update-16-december-2026-140002414.html",
-    "date": "16 दिसंबर 2026"
-  },
-  "tariffs": {
-    "id": "tariffs",
-    "category": "वैचारिकी / व्यापार",
-    "headline": "भारत-यूरोप करार के बाद नई शुल्क दरें कब लागू होंगी?",
-    "subhead": "हस्ताक्षर के बाद समझौते को यूरोपीय संसद की सहमति के लिए भेजा जाना है। इसके बाद यूरोपीय संघ की परिषद को अंतिम निर्णय लेना होगा।",
-    "paragraphs": [
-      "इस बीच करार को अस्थायी रूप से लागू करने का प्रावधान भी है। इसके लिए दोनों पक्षों को एक-दूसरे को सूचित करना होगा कि उन्होंने ज़रूरी घरेलू प्रक्रियाएँ पूरी कर ली हैं।"
-    ],
-    "image": "/images/desh-coins.jpg",
-    "author": "यूरोपीय संघ की परिषद",
-    "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/",
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/gold-silver-price-hike-india-today-rate-list-ibja-update-140012675.html",
     "date": "17 दिसंबर 2026"
   },
-  "budget": {
-    "id": "budget",
+  "cars": {
+    "id": "cars",
+    "category": "व्यापार / वाहन",
+    "headline": "टाटा मोटर्स जनवरी से यात्री वाहनों के दाम 35,000 रुपये तक बढ़ाएगी",
+    "subhead": "टाटा मोटर्स पैसेंजर व्हीकल्स ने जनवरी 2027 से अपनी कारों और एसयूवी की कीमतें बढ़ाने की घोषणा की है।",
+    "paragraphs": [
+      "इस दायरे में पेट्रोल और डीज़ल से चलने वाली गाड़ियों के साथ इलेक्ट्रिक वाहन भी हैं। कंपनी ने अभी हर मॉडल के लिए अलग-अलग बढ़ोतरी का ब्योरा नहीं दिया है।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_32_a_1797513207364.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/business/news/tata-motors-car-price-hike-january-2027-india-news-140016122.html",
+    "date": "17 दिसंबर 2026"
+  },
+  "savings": {
+    "id": "savings",
+    "category": "वैचारिकी / बचत",
+    "headline": "पीपीएफ और सुकन्या समृद्धि की समीक्षा में किन आँकड़ों की ज़रूरत है?",
+    "subhead": "आर्थिक मामलों के विभाग ने छोटी बचत की इन योजनाओं की समीक्षा के लिए आयकर विभाग से आय वर्ग के हिसाब से आँकड़े माँगे हैं।",
+    "paragraphs": [
+      "रिपोर्ट के मुताबिक विभाग को हर आय वर्ग के कुल आँकड़े मिलेंगे। इससे पता चल सकेगा कि अलग-अलग आय वाले परिवार इन योजनाओं का कितना इस्तेमाल करते हैं। समीक्षा के इस कदम से खातों के नियम नहीं बदले हैं।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548__4_1797531645585.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/business/news/govt-reviews-ppf-sukanya-samriddhi-yojana-data-itr-pan-analysis-140018567.html",
+    "date": "17 दिसंबर 2026"
+  },
+  "override": {
+    "id": "override",
+    "category": "वैचारिकी / अमेरिकी संसद",
+    "headline": "राष्ट्रपति के वीटो के बाद भी एपस्टीन विधेयक कानून कैसे बना?",
+    "subhead": "अमेरिका में राष्ट्रपति के वीटो के बाद प्रतिनिधि सभा और सीनेट उसी विधेयक पर फिर मतदान कर सकती हैं। दोनों सदनों में अलग-अलग दो-तिहाई समर्थन मिलना ज़रूरी है।",
+    "paragraphs": [
+      "एपस्टीन मामले में प्रतिनिधि सभा में 415 और सीनेट में 98 सदस्यों ने वीटो पलटने का समर्थन किया। इस तरह राष्ट्रपति के हस्ताक्षर के बिना भी विधेयक कानून बन गया।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/comp_1_-_2026-12-18t090405_072_1797564945692.gif",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/international/news/us-congress-overrides-trump-epstein-files-veto-news-140021769.html",
+    "date": "18 दिसंबर 2026"
+  },
+  "pace": {
+    "id": "pace",
     "category": "वैचारिकी / खेल",
-    "headline": "सिद्धार्थ जून की बोली शुरुआती कीमत की लगभग 66 गुना कैसे बनी?",
-    "subhead": "नीलामी में सिद्धार्थ का नाम 30 लाख रुपये से शुरू हुआ। लखनऊ की आखिरी बोली 19 करोड़ 75 लाख रुपये थी।",
+    "headline": "नीलामी में तेज़ गेंदबाज़ी पर खर्च का हिस्सा कितना घटा?",
+    "subhead": "2024 में तेज़ गेंदबाज़ों और तेज़ गेंदबाज़ी करने वाले ऑलराउंडरों को हर 100 रुपये में से लगभग 67 रुपये मिले थे। इस बार यह हिस्सा करीब 60 रुपये रहा।",
     "paragraphs": [
-      "दोनों रकम लाख रुपये में लिखें तो आखिरी बोली 1,975 लाख बैठती है। इसे 30 से भाग देने पर 65.83 मिलता है। शुरुआती और आखिरी कीमत में 19 करोड़ 45 लाख रुपये का अंतर था।"
+      "दोनों हिस्सों के बीच 7.22 प्रतिशत अंक का अंतर है। इस बार के 223.25 करोड़ रुपये के कुल खर्च में इस श्रेणी के खिलाड़ियों को लगभग 133.55 करोड़ रुपये मिले।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/16/cover_1797425906244.jpg",
+    "image": "/images/sports-lead.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-surprise-pathirana-record-deal-siddharth-june-140007770.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "listing": {
-    "id": "listing",
-    "category": "वैचारिकी / बाज़ार",
-    "headline": "एक ही शेयर की लिस्टिंग पर दो अलग-अलग प्रतिशत क्यों दिखे?",
-    "subhead": "लालबाबा इंजीनियरिंग का निर्गम मूल्य दोनों एक्सचेंजों के लिए 422 रुपये था। एनएसई पर पहले सौदे में इससे 108.05 रुपये और बीएसई पर 108.50 रुपये ज़्यादा मिले।",
-    "paragraphs": [
-      "अंतर को 422 से भाग देकर 100 से गुणा करने पर क्रमशः 25.60 और 25.71 प्रतिशत मिलते हैं। दोनों आँकड़े पहले कारोबार की कीमत बताते हैं। दिन का बंद भाव अलग हो सकता है।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/_________11_1797487146165.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/business/news/lalbaba-engineering-share-listing-nse-bse-ipo-price-gain-update-140011897.html",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-uncapped-players-fast-bowlers-spend-analysis-140016404.html",
     "date": "17 दिसंबर 2026"
   },
   "health": {
     "id": "health",
-    "category": "सेहत / पश्चिम बंगाल",
-    "headline": "एम्स कल्याणी में नया कैंसर वार्ड खुला, सभी 960 बिस्तर अब चालू",
-    "subhead": "पश्चिम बंगाल के एम्स कल्याणी में कैंसर और रक्त रोगों के इलाज के लिए 30 बिस्तरों वाले वार्ड की शुरुआत हुई है।",
+    "category": "सेहत / दिल्ली",
+    "headline": "दिल्ली की जेलों में एचआईवी के साथ जी रहे 345 कैदी, आरटीआई में मिले आँकड़े",
+    "subhead": "सूचना के अधिकार के तहत मिले जवाब के मुताबिक दिल्ली की जेलों में एचआईवी के साथ रह रहे 345 लोगों में से 319 तिहाड़ में हैं।",
     "paragraphs": [
-      "स्वास्थ्य मंत्रालय के मुताबिक अस्पताल में पहले से रेडिएशन ऑन्कोलॉजी और दिन में कीमोथेरेपी की सुविधा थी। नए वार्ड में अब मरीज़ों को भर्ती करके भी इन रोगों का इलाज किया जा सकेगा।"
+      "रिपोर्ट में इस साल अगस्त तक तिहाड़ में 140 लोगों में संक्रमण की पुष्टि का भी उल्लेख है। इनमें छह महिलाएँ थीं। जाँच से यह पता नहीं चलता कि संक्रमण कब या कहाँ हुआ।"
     ],
-    "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/MSO00674.jpg_20261216151308_329dac.jpeg",
-    "author": "स्वास्थ्य एवं परिवार कल्याण मंत्रालय",
-    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350299&lang=1&reg=19",
-    "date": "16 दिसंबर 2026"
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797549472795.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-18-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-140021146.html",
+    "date": "18 दिसंबर 2026"
   }
 }

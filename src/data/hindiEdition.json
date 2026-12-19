@@ -1,276 +1,276 @@
 {
+  "court": {
+    "id": "court",
+    "category": "देश / दिल्ली",
+    "headline": "मतदाता सूची में नाम की शिकायत पर दिल्ली की अदालत ने सोनिया गांधी के खिलाफ एफआईआर का आदेश दिया",
+    "subhead": "राउज़ एवेन्यू कोर्ट ने शनिवार को तुगलक रोड थाने के प्रभारी से कहा कि वे प्राथमिकी दर्ज करें और 22 दिसंबर तक अदालत को कार्रवाई की रिपोर्ट दें।",
+    "paragraphs": [
+      "शिकायतकर्ता विकास कुमार त्रिपाठी का आरोप है कि सोनिया गांधी का नाम 1980 में नई दिल्ली की मतदाता सूची में शामिल किया गया था, जबकि उन्हें भारतीय नागरिकता 1983 में मिली।",
+      "अदालत ने पुलिस को शिकायत पर जाँच शुरू करने का निर्देश दिया है। आरोप पर अभी कोई अंतिम फैसला नहीं हुआ है।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/new_project__2_1797669896654.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/national/news/delhi-court-orders-fir-sonia-gandhi-voter-list-controversy-140033840.html",
+    "date": "19 दिसंबर 2026"
+  },
   "mine": {
     "id": "mine",
     "category": "देश / पश्चिम बंगाल",
-    "headline": "आसनसोल खदान हादसे में मृतकों की संख्या 36 हुई, पंखा खराब होने से बचाव कार्य रुका",
-    "subhead": "चिनाकुरी की तीन नंबर खदान में शुक्रवार सुबह हवा पहुँचाने वाला पंखा खराब हो गया। दैनिक भास्कर के मुताबिक बचाव दल को कुछ समय के लिए बाहर बुलाना पड़ा।",
+    "headline": "चिनाकुरी खदान से 11 और शव निकाले गए, 20 मज़दूरों की तलाश जारी",
+    "subhead": "आसनसोल के पास चिनाकुरी की तीन नंबर खदान में शनिवार को बचाव दल उस हिस्से तक पहुँचा जहाँ बाकी मज़दूरों के फँसे होने की आशंका है।",
     "paragraphs": [
-      "पश्चिम बंगाल के आसनसोल में 13 दिसंबर को इस खदान में विस्फोट हुआ था। शुक्रवार सुबह तक 36 शव निकाले जा चुके थे। रिपोर्ट के मुताबिक 20 से अधिक लोग अब भी अंदर फँसे थे।",
-      "खदान में पानी का स्तर भी बढ़ रहा है। सुबह करीब चार बजे पंखे में खराबी आने के बाद उसकी मरम्मत का काम शुरू हुआ।"
+      "अधिकारियों के मुताबिक हादसे में 42 लोगों की मौत की पुष्टि हुई है। इनमें से शनिवार तक 34 के शव बाहर लाए गए थे और आठ के शव निकालने का काम बाकी था।"
     ],
     "image": "/images/asansol_coal_mine.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/west-bengal-chinakuri-coal-mine-blast-arrests-ecl-accident-update-140021126.html",
-    "date": "18 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/bengal-coal-mine-accident-rescue-operation-ecl-chinakuri-140031377.html",
+    "date": "19 दिसंबर 2026"
   },
-  "review": {
-    "id": "review",
-    "category": "देश / नई दिल्ली",
-    "headline": "दिल्ली लौटते ही प्रधानमंत्री ने आसनसोल में बचाव अभियान की जानकारी ली",
-    "subhead": "चार देशों की यात्रा के बाद शुक्रवार सुबह दिल्ली पहुँचे नरेंद्र मोदी ने हवाई अड्डे पर गृह मंत्री अमित शाह और प्रधानमंत्री कार्यालय के अधिकारियों के साथ बैठक की।",
+  "flight": {
+    "id": "flight",
+    "category": "देश / विमानन",
+    "headline": "दिल्ली से लंदन की उड़ान में इस्तेमाल हुआ पानीपत में बना विमान ईंधन",
+    "subhead": "एअर इंडिया की शुक्रवार की उड़ान एआई 2015 में सामान्य जेट ईंधन के साथ एक प्रतिशत सस्टेनेबल एविएशन फ्यूल मिलाया गया।",
     "paragraphs": [
-      "पश्चिम बंगाल के मुख्यमंत्री शुभेंदु अधिकारी वीडियो के ज़रिए बैठक में शामिल हुए। खदान हादसे के कारण पालम में प्रस्तावित स्वागत कार्यक्रम रद्द कर दिया गया था।"
+      "इंडियन ऑयल ने हरियाणा की पानीपत रिफाइनरी में इस्तेमाल हो चुके खाने के तेल से यह ईंधन तैयार किया। इस उड़ान के लिए एअरबस ए350-900 विमान का इस्तेमाल हुआ।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/comp_1_-_2026-12-18t082741_761_1797562775238.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/cover_1797664431288.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/pm-modi-returns-india-asansol-mine-accident-welcome-cancelled-140021270.html",
-    "date": "18 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/air-india-green-fuel-flight-delhi-london-sustainable-aviation-140033210.html",
+    "date": "19 दिसंबर 2026"
   },
   "winter": {
     "id": "winter",
     "category": "देश / मौसम",
-    "headline": "उत्तर प्रदेश के 45 शहरों में घना कोहरा, 50 से ज़्यादा ट्रेनें देरी से चलीं",
-    "subhead": "शुक्रवार सुबह लखनऊ, कानपुर और प्रयागराज समेत उत्तर प्रदेश के कई शहरों में कोहरे के साथ ठंडी हवाएँ चलीं।",
+    "headline": "हिमाचल में बर्फबारी से 52 सड़कें बंद, कुकुमसेरी में पारा शून्य से 15.4 डिग्री नीचे",
+    "subhead": "लाहौल-स्पीति, कुल्लू, मंडी और चंबा में बर्फबारी से यातायात प्रभावित हुआ है। बंद रास्तों में दो राष्ट्रीय राजमार्ग भी शामिल हैं।",
     "paragraphs": [
-      "वाराणसी और कानपुर समेत कई स्टेशनों पर यात्रियों को ट्रेनों के लिए लंबा इंतज़ार करना पड़ा। राजस्थान के फतेहपुर में रात का तापमान पाँच डिग्री सेल्सियस से नीचे रहा।"
+      "शुक्रवार को केलांग का न्यूनतम तापमान माइनस 13.7 डिग्री और ताबो का माइनस 12.8 डिग्री सेल्सियस रहा।"
     ],
-    "image": "/images/delhi_aqi.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/comp_10_1_1797613510889.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/uttarakhand-himachal-kashmir-snowfall-mp-cold-wave-alert-up-weather-140018127.html",
-    "date": "18 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/national/news/bihar-uttarakhand-himachal-cold-wave-fog-alert-weather-update-2026-140028251.html",
+    "date": "19 दिसंबर 2026"
   },
   "parliament": {
     "id": "parliament",
     "category": "देश / संसद",
-    "headline": "शीतकालीन सत्र से पहले सांसदों के लिए नए निर्देश, संसद परिसर में धरने पर रोक",
-    "subhead": "लोकसभा सचिवालय ने सांसदों से कहा है कि वे संसद भवन परिसर में धरना, भूख हड़ताल या धार्मिक आयोजन नहीं कर सकेंगे।",
+    "headline": "खड़गे और राहुल गांधी ने आदिवासी अधिकारों पर संसद में चर्चा की माँग की",
+    "subhead": "कांग्रेस अध्यक्ष मल्लिकार्जुन खड़गे और लोकसभा में नेता प्रतिपक्ष राहुल गांधी ने शनिवार को प्रधानमंत्री नरेंद्र मोदी को पत्र लिखा।",
     "paragraphs": [
-      "निर्देशों में पोस्टर, तख्तियाँ और बैनर परिसर के अंदर लाने और प्रदर्शित करने पर भी रोक लगाई गई है।"
+      "दोनों नेताओं ने जल, जंगल और ज़मीन पर आदिवासी समुदायों के अधिकारों को लेकर चिंता जताई। उन्होंने शीतकालीन सत्र में मतदाता सूची के विशेष गहन पुनरीक्षण पर भी चर्चा की माँग की।"
     ],
     "image": "/images/new_parliament_delhi.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/national/news/parliament-winter-session-new-bills-list-rs-bulletin-updates-140017434.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "festival": {
-    "id": "festival",
-    "category": "देश / शिक्षा",
-    "headline": "आईआईटी बॉम्बे में 21 दिसंबर से मूड इंडिगो, इस बार भारतीय गलियों पर केंद्रित उत्सव",
-    "subhead": "मुंबई में आईआईटी बॉम्बे का वार्षिक सांस्कृतिक उत्सव 24 दिसंबर तक चलेगा। यह मूड इंडिगो का 56वाँ संस्करण है।",
-    "paragraphs": [
-      "आयोजकों ने इस बार का विषय ‘द गली मेडली’ रखा है। चार दिन के कार्यक्रमों में गीतकार जावेद अख्तर छात्रों से बातचीत करेंगे।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/099-730x548_1797510723694.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/career/news/mood-indigo-iit-bombay-cultural-fest-gali-medley-mumbai-updates-140015947.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "veto": {
-    "id": "veto",
-    "category": "विदेश / अमेरिका",
-    "headline": "अमेरिकी कांग्रेस ने ट्रम्प का वीटो पलटा, एपस्टीन के और दस्तावेज़ जारी करने का विधेयक कानून बना",
-    "subhead": "अमेरिकी प्रतिनिधि सभा और सीनेट ने गुरुवार को राष्ट्रपति डोनाल्ड ट्रम्प की आपत्ति खारिज कर दी। अब प्रशासन को जेफ्री एपस्टीन की जाँच से जुड़े और रिकॉर्ड सार्वजनिक करने होंगे।",
-    "paragraphs": [
-      "ट्रम्प ने एक दिन पहले ही विधेयक पर वीटो लगाया था। दोनों सदनों में रिपब्लिकन और डेमोक्रेट सांसदों ने इसे पलटने के लिए ज़रूरी बहुमत जुटाया।"
-    ],
-    "image": "/images/us-midterms.jpg",
-    "author": "एसोसिएटेड प्रेस",
-    "sourceUrl": "https://apnews.com/article/de06349c70ec020b657821abf48e9105",
-    "date": "18 दिसंबर 2026"
-  },
-  "britain": {
-    "id": "britain",
-    "category": "विदेश / ब्रिटेन",
-    "headline": "ब्रिटेन में हाउस ऑफ लॉर्ड्स की जगह निर्वाचित सीनेट बनाने का प्रस्ताव",
-    "subhead": "प्रधानमंत्री एंडी बर्नहैम ने गुरुवार को हाउस ऑफ कॉमन्स में कहा कि सरकार संसद के ऊपरी सदन की व्यवस्था बदलने के लिए विधेयक लाएगी।",
-    "paragraphs": [
-      "प्रस्ताव के मुताबिक नई सीनेट की संरचना अगले आम चुनाव में मिले मतों से तय होगी। बदलाव के लिए अभी संसद से कानून पारित होना बाकी है।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_31_a_1797512857202.gif",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/international/news/uk-pm-andy-burnham-abolish-house-lords-elected-senate-reform-140016319.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/parliament-winter-session-rahul-gandhi-kharge-pm-modi-tribal-issue-140033084.html",
+    "date": "19 दिसंबर 2026"
   },
   "bangladesh": {
     "id": "bangladesh",
-    "category": "विदेश / दक्षिण एशिया",
-    "headline": "बांग्लादेश के प्रधानमंत्री की भारत यात्रा पर बातचीत, तारीख अभी तय नहीं",
-    "subhead": "बांग्लादेश के विदेश राज्य मंत्री हुमायूं कबीर ने बताया कि प्रधानमंत्री तारिक रहमान अगले साल भारत आ सकते हैं।",
+    "category": "विदेश / बांग्लादेश",
+    "headline": "बांग्लादेश के 11 ज़िलों में शेख हसीना के समर्थकों ने सड़कें रोकीं",
+    "subhead": "शनिवार को गोपालगंज समेत कई ज़िलों में प्रदर्शन के कारण वाहनों की आवाजाही प्रभावित हुई। गोपालगंज पूर्व प्रधानमंत्री शेख हसीना का गृह ज़िला है।",
     "paragraphs": [
-      "गुरुवार को कबीर ने कहा कि दोनों सरकारें यात्रा के बारे में चर्चा कर रही हैं। उन्होंने किसी निश्चित तारीख की पुष्टि नहीं की।"
+      "प्रदर्शन ऐसे समय हुए हैं जब हसीना की वापसी को लेकर अटकलें चल रही हैं। प्रशासन ने सुरक्षा बढ़ाई है।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_30_1797512681218.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/comp_1_1__6_1797671137050.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/international/news/india-bangladesh-ganges-water-sharing-tarique-rahman-visit-talks-140016206.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/bangladesh-gopalganj-road-blockade-sheikh-hasina-protest-update-140033408.html",
+    "date": "19 दिसंबर 2026"
   },
-  "ukraine": {
-    "id": "ukraine",
-    "category": "विदेश / कूटनीति",
-    "headline": "ब्रसेल्स में मोदी और ज़ेलेंस्की की मुलाकात, शांति प्रस्ताव पर चर्चा",
-    "subhead": "बेल्जियम की राजधानी में गुरुवार को प्रधानमंत्री नरेंद्र मोदी और यूक्रेन के राष्ट्रपति वोलोदिमिर ज़ेलेंस्की के बीच करीब आधे घंटे बातचीत हुई।",
+  "israel": {
+    "id": "israel",
+    "category": "विदेश / इज़राइल",
+    "headline": "नेतन्याहू ने समर्थकों से तेल अवीव में सरकार के खिलाफ रैली में आने को कहा",
+    "subhead": "इज़राइल के पूर्व प्रधानमंत्री बेंजामिन नेतन्याहू ने कहा है कि वह शनिवार शाम के प्रदर्शन में शामिल होंगे।",
     "paragraphs": [
-      "दैनिक भास्कर के मुताबिक बैठक में रूस और यूक्रेन के बीच युद्ध रोकने के लिए भारत की ओर से रखे गए प्रस्ताव पर चर्चा हुई।"
+      "प्रदर्शन प्रधानमंत्री गादी आइजनकोट की सरकार के खिलाफ बुलाया गया है। आयोजकों ने रैली का समय स्थानीय समय के अनुसार रात साढ़े आठ बजे रखा है।"
     ],
-    "image": "/images/modi-zelenskyy.jpg",
+    "image": "/images/israel_netanyahu_eisenkot.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/international/news/pm-modi-meets-volodymyr-zelenskyy-brussels-ukraine-russia-war-talks-140014819.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/israel-protest-netanyahu-eizenkot-tel-aviv-demonstration-live-140028166.html",
+    "date": "19 दिसंबर 2026"
   },
-  "rcb": {
-    "id": "rcb",
-    "category": "खेल / आईपीएल",
-    "headline": "आर्यमन विक्रम बिड़ला बने आरसीबी के चेयरमैन, सत्यन गजवानी उपाध्यक्ष",
-    "subhead": "रॉयल चैलेंजर्स बेंगलुरु का अधिग्रहण पूरा होने के बाद फ्रेंचाइज़ी ने नए नेतृत्व की घोषणा की है। बिड़ला घरेलू क्रिकेट में मध्य प्रदेश के लिए खेल चुके हैं।",
+  "ice": {
+    "id": "ice",
+    "category": "विदेश / मौसम",
+    "headline": "यूरोप और अमेरिका में सड़कों पर जमी बर्फ से कई हादसे",
+    "subhead": "कोसोवो, पोलैंड, जर्मनी और अमेरिका में फिसलन की वजह से कई जगह गाड़ियाँ दुर्घटनाग्रस्त हुईं। दैनिक भास्कर की रिपोर्ट के मुताबिक अलग-अलग हादसों में सौ से अधिक लोग घायल हुए।",
     "paragraphs": [
-      "आदित्य बिड़ला समूह, टाइम्स ऑफ इंडिया समूह, बोल्ट वेंचर्स और ब्लैकस्टोन ने मिलकर फ्रेंचाइज़ी खरीदी है। नए प्रबंधन ने बेंगलुरु से टीम का जुड़ाव बनाए रखने की बात कही।"
+      "कोसोवो की राजधानी प्रिस्टिना में भी सड़कों पर बर्फ की पतली परत जम गई। वहाँ पैदल यात्रियों को भी सड़क पार करने में मुश्किल हुई।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797556944108.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/dbgifmagic_-_2026-12-19t084259_821_1797650081925.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/rcb-acquisition-bengaluru-aryaman-birla-satyan-gajwani-news-140021308.html",
+    "sourceUrl": "https://www.bhaskar.com/g/international/news/black-ice-accidents-kosovo-germany-usa-winter-weather-updates-140031891.html",
+    "date": "19 दिसंबर 2026"
+  },
+  "mauritius": {
+    "id": "mauritius",
+    "category": "विदेश / हिंद महासागर",
+    "headline": "भारत और मॉरीशस के संयुक्त अभियान में 360 किलो मादक पदार्थ ज़ब्त",
+    "subhead": "मॉरीशस के प्रधानमंत्री नवीन रामगुलाम ने शुक्रवार को संसद में भारतीय नौसेना और मॉरीशस के तटरक्षक बल के संयुक्त अभियान की जानकारी दी।",
+    "paragraphs": [
+      "16 दिसंबर को अभियान के दौरान जहाज़ से समुद्र में फेंके गए 18 पैकेट बरामद किए गए। रामगुलाम के मुताबिक यह समुद्र में मॉरीशस की अब तक की सबसे बड़ी ऐसी बरामदगी है।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797615561583.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/international/news/indian-navy-mauritius-coast-guard-drug-bust-indian-ocean-pakistani-140028648.html",
     "date": "18 दिसंबर 2026"
+  },
+  "odi": {
+    "id": "odi",
+    "category": "खेल / भारत-श्रीलंका",
+    "headline": "तीसरे वनडे में जडेजा ने तोड़ी श्रीलंका की 70 रन की सलामी साझेदारी",
+    "subhead": "रवींद्र जडेजा ने 13वें ओवर में अपनी ही गेंद पर कमिंडु मेंडिस का कैच लिया। मेंडिस 20 रन बनाकर आउट हुए।",
+    "paragraphs": [
+      "पथुम निसंका ने अर्धशतक पूरा किया। श्रीलंका की पारी के पहले 16 ओवर में एक विकेट पर 83 रन बने।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/cover_1797673072750.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/india-sri-lanka-decider-match-rohit-sharma-series-win-history-140027709.html",
+    "date": "19 दिसंबर 2026"
   },
   "adelaide": {
     "id": "adelaide",
     "category": "खेल / टेस्ट क्रिकेट",
-    "headline": "एडिलेड टेस्ट में दूसरे दिन लंच तक न्यूज़ीलैंड के सात विकेट पर 310 रन",
-    "subhead": "ऑस्ट्रेलिया के खिलाफ न्यूज़ीलैंड ने सुबह चार विकेट पर 240 रन से पहली पारी आगे बढ़ाई। लंच तक टीम ने 70 रन जोड़े और तीन विकेट गँवाए।",
+    "headline": "एडिलेड में ट्रेविस हेड के 151 रन, तीसरे दिन न्यूज़ीलैंड की बढ़त 46 रन",
+    "subhead": "न्यूज़ीलैंड के 384 रन के जवाब में ऑस्ट्रेलिया की पहली पारी 363 पर समाप्त हुई। इस तरह मेहमान टीम को पहली पारी में 21 रन की बढ़त मिली।",
     "paragraphs": [
-      "मिचेल स्टार्क ने पारी में अपने विकेटों की संख्या तीन तक पहुँचाई। उनकी गेंद पर स्टीव स्मिथ ने दूसरी स्लिप में एक हाथ से डेरिल मिचेल का कैच लिया।"
+      "तीसरे दिन का खेल खत्म होने तक न्यूज़ीलैंड ने दूसरी पारी में बिना विकेट खोए 25 रन और जोड़ लिए।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797563140965.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/cover_1797651156298.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/adelaide-test-steve-smith-catch-mitchell-starc-australia-new-zealand-140021654.html",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/travis-head-century-adelaide-test-australia-new-zealand-smith-140031899.html",
+    "date": "19 दिसंबर 2026"
+  },
+  "hazare": {
+    "id": "hazare",
+    "category": "खेल / विजय हज़ारे ट्रॉफी",
+    "headline": "ऋषभ पंत ने 82 गेंदों पर बनाए 112 रन, दिल्ली का स्कोर 376 पहुँचा",
+    "subhead": "राजस्थान के खिलाफ दिल्ली के कप्तान ऋषभ पंत ने दस चौके और छह छक्के लगाए। दिल्ली ने 50 ओवर में नौ विकेट गँवाए।",
+    "paragraphs": [
+      "एक अन्य मैच में आंध्र प्रदेश ने बिहार के सामने 376 रन का लक्ष्य रखा। बिहार के कप्तान वैभव सूर्यवंशी दो रन बनाकर आउट हुए।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/cover_1797666811703.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/vijay-hazare-trophy-up-puducherry-bihar-andhra-cricket-match-score-140033261.html",
+    "date": "19 दिसंबर 2026"
+  },
+  "asia": {
+    "id": "asia",
+    "category": "खेल / महिला क्रिकेट",
+    "headline": "बांग्लादेश को 55 रन से हराकर भारत अंडर-19 महिला एशिया कप के फाइनल में",
+    "subhead": "दुबई में शुक्रवार को हुए टी20 सेमीफाइनल में भारतीय टीम ने चार विकेट पर 141 रन बनाए। इरा ने 51 रन की पारी खेली।",
+    "paragraphs": [
+      "बांग्लादेश को जीत के लिए 142 रन चाहिए थे। भारतीय गेंदबाज़ों ने पूरी टीम को 17.3 ओवर में 86 रन पर समेट दिया।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/hz0fkoxb0aaq52p-730x548_1797597188058.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/india-u19-women-asia-cup-final-bangladesh-sri-lanka-cricket-match-140026285.html",
     "date": "18 दिसंबर 2026"
-  },
-  "squash": {
-    "id": "squash",
-    "category": "खेल / स्क्वैश",
-    "headline": "भारत ने विश्व पुरुष टीम स्क्वैश चैंपियनशिप में पहली बार पदक पक्का किया",
-    "subhead": "दक्षिण कोरिया में भारत ने स्विट्ज़रलैंड को 2-0 से हराकर सेमीफाइनल में प्रवेश किया। शुक्रवार को अंतिम चार में भारत का मुकाबला फ्रांस से तय है।",
-    "paragraphs": [
-      "रमित और अभय ने अपने मुकाबले जीते। दो जीत के साथ ही क्वार्टर फाइनल का फैसला हो गया और तीसरा मैच खेलने की ज़रूरत नहीं पड़ी।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/dbgifmagic__76_1797525725163.gif",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/sports/news/india-squash-team-world-championship-semifinal-cheongju-win-140017377.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "auction": {
-    "id": "auction",
-    "category": "खेल / आईपीएल",
-    "headline": "आईपीएल नीलामी में लगभग 60 प्रतिशत रकम तेज़ गेंदबाज़ों और सीम बॉलिंग ऑलराउंडरों पर लगी",
-    "subhead": "आईपीएल 2027 की मिनी नीलामी में दस टीमों ने 68 खिलाड़ियों को चुना। इन खिलाड़ियों पर कुल 223.25 करोड़ रुपये खर्च हुए।",
-    "paragraphs": [
-      "तेज़ गेंदबाज़ों और तेज़ गेंदबाज़ी करने वाले ऑलराउंडरों की हिस्सेदारी 59.82 प्रतिशत रही। 2024 की नीलामी में इन्हीं खिलाड़ियों पर कुल खर्च का 67.04 प्रतिशत लगा था।"
-    ],
-    "image": "/images/sports-lead.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-uncapped-players-fast-bowlers-spend-analysis-140016404.html",
-    "date": "17 दिसंबर 2026"
-  },
-  "market": {
-    "id": "market",
-    "category": "व्यापार / शेयर बाज़ार",
-    "headline": "शुक्रवार सुबह सेंसेक्स करीब 300 अंक गिरा, निफ्टी 25,600 से नीचे",
-    "subhead": "18 दिसंबर के शुरुआती कारोबार में सेंसेक्स 83,300 के नीचे आ गया। निफ्टी में भी करीब 60 अंक की गिरावट दिखी।",
-    "paragraphs": [
-      "रोज़मर्रा की उपभोक्ता वस्तुएँ बनाने वाली कंपनियों और वाहन कंपनियों के शेयरों पर बिकवाली का ज़्यादा दबाव रहा।"
-    ],
-    "image": "/images/sensex_nifty_bse.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/business/news/nifty-sensex-market-crash-fmcg-auto-share-selloff-live-update-140021897.html",
-    "date": "18 दिसंबर 2026"
-  },
-  "apple": {
-    "id": "apple",
-    "category": "व्यापार / तकनीक",
-    "headline": "भारत में एपल ने सेल्फ सर्विस रिपेयर की शुरुआत की",
-    "subhead": "एपल ने 17 दिसंबर को भारत में दो सेवाएँ शुरू कीं। इनके ज़रिए ग्राहक और स्वतंत्र मरम्मत केंद्र कंपनी के असली पुर्ज़े, औज़ार और मरम्मत के निर्देश हासिल कर सकेंगे।",
-    "paragraphs": [
-      "सेल्फ सर्विस रिपेयर उन ग्राहकों के लिए है जिन्हें इलेक्ट्रॉनिक उपकरणों की मरम्मत का अनुभव है। स्वतंत्र दुकानों के लिए कंपनी ने अलग से पुर्ज़ों की आपूर्ति का कार्यक्रम शुरू किया है।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548__3_1797530009789.jpg",
-    "author": "एपल",
-    "sourceUrl": "https://www.apple.com/in/newsroom/2026/12/apple-launches-new-repair-options-in-india/",
-    "date": "17 दिसंबर 2026"
-  },
-  "gold": {
-    "id": "gold",
-    "category": "व्यापार / सर्राफा",
-    "headline": "गुरुवार को चाँदी 3,370 रुपये प्रति किलो चढ़ी, सोना भी महँगा हुआ",
-    "subhead": "इंडिया बुलियन एंड ज्वेलर्स एसोसिएशन के मुताबिक 17 दिसंबर को एक किलो चाँदी का भाव करीब 1.49 लाख रुपये पर पहुँचा।",
-    "paragraphs": [
-      "दस ग्राम 24 कैरेट सोने की कीमत 652 रुपये बढ़ी। इस बढ़त के बाद इसका भाव करीब 1.26 लाख रुपये रहा।"
-    ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/eod-8__2_1797489902006.gif",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/business/news/gold-silver-price-hike-india-today-rate-list-ibja-update-140012675.html",
-    "date": "17 दिसंबर 2026"
   },
   "cars": {
     "id": "cars",
     "category": "व्यापार / वाहन",
-    "headline": "टाटा मोटर्स जनवरी से यात्री वाहनों के दाम 35,000 रुपये तक बढ़ाएगी",
-    "subhead": "टाटा मोटर्स पैसेंजर व्हीकल्स ने जनवरी 2027 से अपनी कारों और एसयूवी की कीमतें बढ़ाने की घोषणा की है।",
+    "headline": "मर्सिडीज़-बेंज़ ने भारत में नौ आयातित मॉडलों के दाम 65 लाख रुपये तक घटाए",
+    "subhead": "18 दिसंबर से लागू कीमतों के मुताबिक अलग-अलग मॉडलों पर 7.5 लाख से 65 लाख रुपये तक की कटौती हुई है।",
     "paragraphs": [
-      "इस दायरे में पेट्रोल और डीज़ल से चलने वाली गाड़ियों के साथ इलेक्ट्रिक वाहन भी हैं। कंपनी ने अभी हर मॉडल के लिए अलग-अलग बढ़ोतरी का ब्योरा नहीं दिया है।"
+      "मेबैक एसएल 680 मोनोग्राम सीरीज़ की कीमत 4.40 करोड़ से घटकर 3.75 करोड़ रुपये हुई। कंपनी ने भारत और यूरोपीय संघ के व्यापार समझौते से संभावित बचत और रुपये की मज़बूती को वजह बताया।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/comp_32_a_1797513207364.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/newsroom-composite-730x548__8_1797655951546.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/business/news/tata-motors-car-price-hike-january-2027-india-news-140016122.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/india-eu-fta-luxury-car-price-cut-mercedes-audi-launch-update-140032384.html",
+    "date": "19 दिसंबर 2026"
   },
-  "savings": {
-    "id": "savings",
-    "category": "वैचारिकी / बचत",
-    "headline": "पीपीएफ और सुकन्या समृद्धि की समीक्षा में किन आँकड़ों की ज़रूरत है?",
-    "subhead": "आर्थिक मामलों के विभाग ने छोटी बचत की इन योजनाओं की समीक्षा के लिए आयकर विभाग से आय वर्ग के हिसाब से आँकड़े माँगे हैं।",
+  "cooling": {
+    "id": "cooling",
+    "category": "व्यापार / उपभोक्ता सामान",
+    "headline": "जनवरी से चुनिंदा एसी के दाम छह प्रतिशत तक बढ़ेंगे",
+    "subhead": "वोल्टास, डाइकिन, बॉश होम कम्फर्ट इंडिया और हायर ने डीलरों को एक जनवरी से नई कीमतें लागू करने की जानकारी दी है।",
     "paragraphs": [
-      "रिपोर्ट के मुताबिक विभाग को हर आय वर्ग के कुल आँकड़े मिलेंगे। इससे पता चल सकेगा कि अलग-अलग आय वाले परिवार इन योजनाओं का कितना इस्तेमाल करते हैं। समीक्षा के इस कदम से खातों के नियम नहीं बदले हैं।"
+      "कंपनियों ने तांबे की बढ़ती लागत का हवाला दिया। अगर 40,000 रुपये वाले मॉडल पर पूरी छह प्रतिशत बढ़ोतरी लागू होती है तो उसकी कीमत 42,400 रुपये होगी।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/17/newsroom-composite-730x548__4_1797531645585.jpg",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/comp_13_1_1797652381156.gif",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/business/news/govt-reviews-ppf-sukanya-samriddhi-yojana-data-itr-pan-analysis-140018567.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/india-ac-price-hike-copper-cost-voltas-daikin-news-2026-140032001.html",
+    "date": "19 दिसंबर 2026"
   },
-  "override": {
-    "id": "override",
-    "category": "वैचारिकी / अमेरिकी संसद",
-    "headline": "राष्ट्रपति के वीटो के बाद भी एपस्टीन विधेयक कानून कैसे बना?",
-    "subhead": "अमेरिका में राष्ट्रपति के वीटो के बाद प्रतिनिधि सभा और सीनेट उसी विधेयक पर फिर मतदान कर सकती हैं। दोनों सदनों में अलग-अलग दो-तिहाई समर्थन मिलना ज़रूरी है।",
+  "gold": {
+    "id": "gold",
+    "category": "व्यापार / निवेश",
+    "headline": "नवंबर में भारत के गोल्ड ईटीएफ में 9,080 करोड़ रुपये का शुद्ध निवेश",
+    "subhead": "वर्ल्ड गोल्ड काउंसिल के आँकड़ों के मुताबिक भारतीय गोल्ड ईटीएफ में लगातार छठे महीने निकासी से ज़्यादा निवेश आया।",
     "paragraphs": [
-      "एपस्टीन मामले में प्रतिनिधि सभा में 415 और सीनेट में 98 सदस्यों ने वीटो पलटने का समर्थन किया। इस तरह राष्ट्रपति के हस्ताक्षर के बिना भी विधेयक कानून बन गया।"
+      "जनवरी के बाद यह किसी एक महीने का सबसे बड़ा शुद्ध निवेश था। इसी अवधि में अमेरिका और चीन के गोल्ड फंडों में निकासी ज़्यादा रही।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/comp_1_-_2026-12-18t090405_072_1797564945692.gif",
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/newsroom-composite-730x548__6_1797593942446.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/international/news/us-congress-overrides-trump-epstein-files-veto-news-140021769.html",
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/india-gold-etf-investment-surge-china-usa-investors-market-update-140025545.html",
     "date": "18 दिसंबर 2026"
   },
-  "pace": {
-    "id": "pace",
-    "category": "वैचारिकी / खेल",
-    "headline": "नीलामी में तेज़ गेंदबाज़ी पर खर्च का हिस्सा कितना घटा?",
-    "subhead": "2024 में तेज़ गेंदबाज़ों और तेज़ गेंदबाज़ी करने वाले ऑलराउंडरों को हर 100 रुपये में से लगभग 67 रुपये मिले थे। इस बार यह हिस्सा करीब 60 रुपये रहा।",
+  "children": {
+    "id": "children",
+    "category": "व्यापार / तकनीक",
+    "headline": "बाल अधिकार आयोग का प्रस्ताव, 15 साल तक के बच्चों के लिए एआई चैटबॉट पर रोक लगे",
+    "subhead": "राष्ट्रीय बाल अधिकार संरक्षण आयोग ने बच्चों की उम्र के अनुसार डिजिटल सेवाओं के नियम तय करने का मसौदा पेश किया है।",
     "paragraphs": [
-      "दोनों हिस्सों के बीच 7.22 प्रतिशत अंक का अंतर है। इस बार के 223.25 करोड़ रुपये के कुल खर्च में इस श्रेणी के खिलाड़ियों को लगभग 133.55 करोड़ रुपये मिले।"
+      "इसमें 18 साल से कम उम्र के उपयोगकर्ताओं के लिए अपने आप वीडियो चलने और एल्गोरिदम से सामग्री चुनने वाली फीड पर रोक की सिफारिश भी है। अभी मसौदे पर राय माँगी गई है।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/newsroom-composite-730x548__7_1797602641342.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/business/news/ncpcr-guidelines-social-media-kids-ai-chatbot-ban-india-news-140027397.html",
+    "date": "18 दिसंबर 2026"
+  },
+  "fuel": {
+    "id": "fuel",
+    "category": "वैचारिकी / विमानन",
+    "headline": "दिल्ली से लंदन की उड़ान में एक प्रतिशत वैकल्पिक ईंधन का क्या मतलब है?",
+    "subhead": "विमान के ईंधन को 100 बराबर हिस्सों में बाँटें तो एक हिस्सा पानीपत में तैयार सस्टेनेबल एविएशन फ्यूल का था। बाकी 99 हिस्से पारंपरिक जेट ईंधन के थे।",
+    "paragraphs": [
+      "मिश्रण का प्रतिशत बताता है कि विमान में कौन सा ईंधन कितनी मात्रा में भरा गया। उत्सर्जन में कितनी कमी आई, यह जानने के लिए दोनों ईंधनों के उत्पादन और इस्तेमाल का हिसाब भी चाहिए।"
+    ],
+    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/19/cover_1797664431288.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/national/news/air-india-green-fuel-flight-delhi-london-sustainable-aviation-140033210.html",
+    "date": "19 दिसंबर 2026"
+  },
+  "pricing": {
+    "id": "pricing",
+    "category": "वैचारिकी / कीमतें",
+    "headline": "65 लाख रुपये की कटौती को 14.8 प्रतिशत कैसे गिना गया?",
+    "subhead": "मेबैक के इस मॉडल की पुरानी कीमत 440 लाख रुपये और नई कीमत 375 लाख रुपये है। फर्क 65 लाख रुपये का है।",
+    "paragraphs": [
+      "कीमत में गिरावट का प्रतिशत निकालने के लिए 65 को पुरानी कीमत 440 से भाग देकर 100 से गुणा करते हैं। नतीजा लगभग 14.8 प्रतिशत है। दूसरे मॉडलों की पुरानी कीमत और छूट अलग हैं।"
+    ],
+    "image": "/images/desh-coins.jpg",
+    "author": "दैनिक भास्कर",
+    "sourceUrl": "https://www.bhaskar.com/g/business/news/india-eu-fta-luxury-car-price-cut-mercedes-audi-launch-update-140032384.html",
+    "date": "19 दिसंबर 2026"
+  },
+  "lead": {
+    "id": "lead",
+    "category": "वैचारिकी / क्रिकेट",
+    "headline": "स्कोरबोर्ड पर 25 रन, फिर न्यूज़ीलैंड की बढ़त 46 कैसे हुई?",
+    "subhead": "टेस्ट में दूसरी पारी का स्कोर शून्य से शुरू होता है। मैच में कुल बढ़त निकालने के लिए पहली पारी का अंतर भी जोड़ते हैं।",
+    "paragraphs": [
+      "एडिलेड में न्यूज़ीलैंड ने पहली पारी में ऑस्ट्रेलिया से 21 रन ज़्यादा बनाए। तीसरे दिन दूसरी पारी के 25 रन जोड़ने पर कुल अंतर 46 रन हो गया।"
     ],
     "image": "/images/sports-lead.jpg",
     "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/ipl-2027-auction-uncapped-players-fast-bowlers-spend-analysis-140016404.html",
-    "date": "17 दिसंबर 2026"
+    "sourceUrl": "https://www.bhaskar.com/g/sports/cricket/news/travis-head-century-adelaide-test-australia-new-zealand-smith-140031899.html",
+    "date": "19 दिसंबर 2026"
   },
   "health": {
     "id": "health",
-    "category": "सेहत / दिल्ली",
-    "headline": "दिल्ली की जेलों में एचआईवी के साथ जी रहे 345 कैदी, आरटीआई में मिले आँकड़े",
-    "subhead": "सूचना के अधिकार के तहत मिले जवाब के मुताबिक दिल्ली की जेलों में एचआईवी के साथ रह रहे 345 लोगों में से 319 तिहाड़ में हैं।",
+    "category": "सेहत / जन स्वास्थ्य",
+    "headline": "भुवनेश्वर में चार राज्यों के पारंपरिक आदिवासी चिकित्सकों को जन स्वास्थ्य का प्रशिक्षण",
+    "subhead": "ओडिशा, छत्तीसगढ़, झारखंड और मध्य प्रदेश के पारंपरिक चिकित्सकों के लिए 17 और 18 दिसंबर को भुवनेश्वर में दो दिन का कार्यक्रम हुआ।",
     "paragraphs": [
-      "रिपोर्ट में इस साल अगस्त तक तिहाड़ में 140 लोगों में संक्रमण की पुष्टि का भी उल्लेख है। इनमें छह महिलाएँ थीं। जाँच से यह पता नहीं चलता कि संक्रमण कब या कहाँ हुआ।"
+      "प्रशिक्षण में आम बीमारियों के शुरुआती लक्षण पहचानने और मरीज़ों को समय पर स्वास्थ्य केंद्र तक पहुँचाने पर ज़ोर दिया गया। जनजातीय कार्य मंत्रालय और आईसीएमआर के राष्ट्रीय स्वास्थ्य अनुसंधान संस्थान ने जनहित पहल के तहत इसका आयोजन किया।"
     ],
-    "image": "https://images.bhaskarassets.com/thumb/1000x1000/web2images/521/2026/12/18/cover_1797549472795.jpg",
-    "author": "दैनिक भास्कर",
-    "sourceUrl": "https://www.bhaskar.com/g/national/news/breaking-news-live-updates-headlines-18-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-140021146.html",
+    "image": "https://static.pib.gov.in/WriteReadData/userfiles/image/2026/dec/image001_20261218161458_49da4b.jpg",
+    "author": "पत्र सूचना ब्यूरो",
+    "sourceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2351416&lang=1&reg=1",
     "date": "18 दिसंबर 2026"
   }
 }
